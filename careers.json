@@ -1,0 +1,397 @@
+[
+  {
+    "title": "AI/ML Engineer",
+    "level": "High-growth technical path",
+    "description": "Build intelligent systems using data, machine learning and AI models.",
+    "fit": "Strong fit for students who enjoy Python, mathematics, data and problem solving.",
+    "interests": [
+      "Artificial Intelligence",
+      "Data Science",
+      "Problem Solving"
+    ],
+    "skills": [
+      "Python",
+      "Basic Mathematics",
+      "Statistics",
+      "Machine Learning",
+      "SQL",
+      "Git"
+    ],
+    "projects": [
+      "Student Performance Predictor",
+      "Resume Skill Analyzer",
+      "Recommendation System"
+    ],
+    "roadmap": [
+      {
+        "focus": "Python + Mathematics",
+        "activity": "Practice Python, NumPy basics and mathematical foundations.",
+        "outcome": "Comfortable with data types, functions, vectors and basic statistics."
+      },
+      {
+        "focus": "Data Analysis",
+        "activity": "Clean a dataset and build exploratory analysis with pandas and visualisations.",
+        "outcome": "A documented EDA notebook."
+      },
+      {
+        "focus": "Machine Learning",
+        "activity": "Learn regression, classification, evaluation and build a baseline model.",
+        "outcome": "A working ML model with evaluation metrics."
+      },
+      {
+        "focus": "Practical AI Project",
+        "activity": "Build, document and demo an end-to-end AI/ML application.",
+        "outcome": "A portfolio-ready project."
+      }
+    ],
+    "project_details": [
+      {
+        "name": "AI Career Skill Gap Analyzer",
+        "description": "Compare a student's skills with a target role and rank learning priorities.",
+        "difficulty": "Intermediate",
+        "stack": [
+          "Python",
+          "Streamlit",
+          "Machine Learning/LLM"
+        ],
+        "skills": [
+          "Data processing",
+          "Prompt design",
+          "Recommendation logic"
+        ]
+      },
+      {
+        "name": "Student Performance Predictor",
+        "description": "Predict academic performance from study behaviour and explain important factors.",
+        "difficulty": "Beginner",
+        "stack": [
+          "Python",
+          "Pandas",
+          "Scikit-learn",
+          "Streamlit"
+        ],
+        "skills": [
+          "Regression",
+          "EDA",
+          "Model evaluation"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Data Scientist",
+    "level": "Analytics + AI path",
+    "description": "Turn data into insights, predictions and decisions.",
+    "fit": "Good for students who enjoy statistics, patterns, business questions and experimentation.",
+    "interests": [
+      "Data Science",
+      "Problem Solving",
+      "Artificial Intelligence"
+    ],
+    "skills": [
+      "Python",
+      "Statistics",
+      "SQL",
+      "Machine Learning",
+      "Git"
+    ],
+    "projects": [
+      "Customer Churn Analysis",
+      "Sales Forecasting",
+      "Recommendation System"
+    ],
+    "roadmap": [
+      {
+        "focus": "Python + Statistics",
+        "activity": "Practice Python data structures, probability and descriptive statistics.",
+        "outcome": "Strong analytical foundations."
+      },
+      {
+        "focus": "SQL + Data Analysis",
+        "activity": "Query relational data and perform EDA.",
+        "outcome": "SQL portfolio exercises and an EDA report."
+      },
+      {
+        "focus": "Machine Learning",
+        "activity": "Build classification and regression models and compare metrics.",
+        "outcome": "A reproducible ML notebook."
+      },
+      {
+        "focus": "Portfolio Project",
+        "activity": "Solve a real dataset problem from data collection to insights.",
+        "outcome": "A polished case study."
+      }
+    ],
+    "project_details": [
+      {
+        "name": "Student Analytics Dashboard",
+        "description": "Analyse student learning behaviour and surface actionable insights.",
+        "difficulty": "Beginner",
+        "stack": [
+          "Python",
+          "Pandas",
+          "Plotly",
+          "Streamlit"
+        ],
+        "skills": [
+          "EDA",
+          "Visualisation",
+          "Storytelling"
+        ]
+      },
+      {
+        "name": "Customer Churn Predictor",
+        "description": "Predict churn and identify the factors most associated with customer attrition.",
+        "difficulty": "Intermediate",
+        "stack": [
+          "Python",
+          "Scikit-learn",
+          "Pandas",
+          "Streamlit"
+        ],
+        "skills": [
+          "Classification",
+          "Feature engineering",
+          "Evaluation"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Full Stack Developer",
+    "level": "Product engineering path",
+    "description": "Build complete web applications across frontend, backend, APIs and databases.",
+    "fit": "Good for students who like building visible products and solving application-level problems.",
+    "interests": [
+      "Web Development",
+      "Problem Solving",
+      "UI/UX"
+    ],
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "Backend Development",
+      "APIs",
+      "Databases",
+      "Git"
+    ],
+    "projects": [
+      "Task Management App",
+      "E-commerce MVP",
+      "Student Portal"
+    ],
+    "roadmap": [
+      {
+        "focus": "Frontend Foundations",
+        "activity": "Strengthen HTML, CSS and JavaScript through responsive pages.",
+        "outcome": "A responsive multi-page interface."
+      },
+      {
+        "focus": "React",
+        "activity": "Learn components, state, routing and API integration.",
+        "outcome": "A functional React frontend."
+      },
+      {
+        "focus": "Backend + APIs",
+        "activity": "Build REST APIs, authentication and validation.",
+        "outcome": "A working backend service."
+      },
+      {
+        "focus": "Database + Deployment",
+        "activity": "Connect a database, test the app and deploy an MVP.",
+        "outcome": "An end-to-end portfolio application."
+      }
+    ],
+    "project_details": [
+      {
+        "name": "Student Opportunity Hub",
+        "description": "A platform for students to track internships, hackathons and applications.",
+        "difficulty": "Intermediate",
+        "stack": [
+          "React",
+          "Node.js",
+          "REST API",
+          "PostgreSQL"
+        ],
+        "skills": [
+          "Frontend",
+          "Backend",
+          "Database"
+        ]
+      },
+      {
+        "name": "Smart Study Planner",
+        "description": "A task planner that creates study schedules from deadlines and available time.",
+        "difficulty": "Beginner",
+        "stack": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Firebase"
+        ],
+        "skills": [
+          "UI",
+          "CRUD",
+          "Cloud database"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Cybersecurity Analyst",
+    "level": "Security path",
+    "description": "Protect systems and users by identifying threats, vulnerabilities and suspicious behaviour.",
+    "fit": "Good for students curious about networks, operating systems, security and investigation.",
+    "interests": [
+      "Cybersecurity",
+      "Problem Solving"
+    ],
+    "skills": [
+      "Linux",
+      "Networking",
+      "Python",
+      "Git",
+      "Security Fundamentals"
+    ],
+    "projects": [
+      "Phishing URL Detector",
+      "Log Anomaly Detector",
+      "Password Audit Tool"
+    ],
+    "roadmap": [
+      {
+        "focus": "Linux + Networking",
+        "activity": "Learn shell commands, processes, TCP/IP and HTTP fundamentals.",
+        "outcome": "Comfortable navigating and analysing basic systems."
+      },
+      {
+        "focus": "Security Fundamentals",
+        "activity": "Study authentication, common attacks, vulnerabilities and secure practices.",
+        "outcome": "A security fundamentals checklist."
+      },
+      {
+        "focus": "Python for Security",
+        "activity": "Automate log parsing and simple security checks.",
+        "outcome": "A small security automation tool."
+      },
+      {
+        "focus": "Security Project",
+        "activity": "Build a defensive detection tool and document findings.",
+        "outcome": "A responsible cybersecurity portfolio project."
+      }
+    ],
+    "project_details": [
+      {
+        "name": "Phishing URL Detector",
+        "description": "Classify URLs using explainable features and present a simple risk score.",
+        "difficulty": "Intermediate",
+        "stack": [
+          "Python",
+          "Scikit-learn",
+          "Streamlit"
+        ],
+        "skills": [
+          "Feature engineering",
+          "Classification",
+          "Security awareness"
+        ]
+      },
+      {
+        "name": "Log Anomaly Dashboard",
+        "description": "Visualise login and system events and flag unusual patterns.",
+        "difficulty": "Intermediate",
+        "stack": [
+          "Python",
+          "Pandas",
+          "Plotly",
+          "Streamlit"
+        ],
+        "skills": [
+          "Log analysis",
+          "Anomaly detection",
+          "Visualisation"
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Cloud Engineer",
+    "level": "Infrastructure + platform path",
+    "description": "Design, deploy and operate reliable applications and infrastructure in the cloud.",
+    "fit": "Good for students interested in systems, automation, networking and scalable applications.",
+    "interests": [
+      "Cloud Computing",
+      "Problem Solving"
+    ],
+    "skills": [
+      "Linux",
+      "Networking",
+      "Git",
+      "Cloud",
+      "Python"
+    ],
+    "projects": [
+      "Cloud Cost Dashboard",
+      "Serverless API",
+      "Containerised Web App"
+    ],
+    "roadmap": [
+      {
+        "focus": "Linux + Networking",
+        "activity": "Learn processes, permissions, DNS, HTTP and basic networking.",
+        "outcome": "Strong systems fundamentals."
+      },
+      {
+        "focus": "Cloud Fundamentals",
+        "activity": "Learn compute, storage, databases, IAM and monitoring concepts.",
+        "outcome": "A cloud architecture diagram."
+      },
+      {
+        "focus": "Automation",
+        "activity": "Use Python and Git to automate repeatable tasks.",
+        "outcome": "A small automation script and CI workflow."
+      },
+      {
+        "focus": "Deploy an Application",
+        "activity": "Containerise and deploy a small application with monitoring.",
+        "outcome": "A live cloud-hosted MVP."
+      }
+    ],
+    "project_details": [
+      {
+        "name": "Serverless Student API",
+        "description": "Build a small API for student profiles using serverless components.",
+        "difficulty": "Intermediate",
+        "stack": [
+          "Python",
+          "AWS Lambda",
+          "API Gateway",
+          "DynamoDB"
+        ],
+        "skills": [
+          "Serverless",
+          "API design",
+          "Cloud architecture"
+        ]
+      },
+      {
+        "name": "Cloud Cost Dashboard",
+        "description": "Create a dashboard that visualises sample cloud usage and cost trends.",
+        "difficulty": "Beginner",
+        "stack": [
+          "Python",
+          "Pandas",
+          "Plotly",
+          "Streamlit"
+        ],
+        "skills": [
+          "Data analysis",
+          "Cloud concepts",
+          "Visualisation"
+        ]
+      }
+    ]
+  }
+]
