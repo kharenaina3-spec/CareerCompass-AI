@@ -105,9 +105,22 @@ div[data-testid="stMetric"] {
 """, unsafe_allow_html=True)
 
 # ----------------------------- DATA -----------------------------
+
 def load_careers():
+    if not CAREERS_PATH.exists():
+        st.error(f"Career data file not found: {CAREERS_PATH}")
+        st.write("Files available in project folder:")
+        st.write([
+            str(p) for p in APP_DIR.rglob("*")
+            if p.is_file() and ".venv" not in str(p)
+        ])
+        st.stop()
+
     with open(CAREERS_PATH, "r", encoding="utf-8") as f:
         return json.load(f)
+
+
+CAREERS = load_careers()
 
 CAREERS = load_careers()
 CAREER_TITLES = [c["title"] for c in CAREERS]
